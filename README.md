@@ -12,7 +12,7 @@ I will create a collection of live-coded music written in [Strudel](https://stru
 
 ## How to Run Locally
 
-1. **In the Browser:** Click any **Play in Strudel** link above, or paste the contents of any `.strudel` file into the [Strudel REPL](https://strudel.cc).
+1. **In the Browser:** Paste the contents of any `.strudel` (from the "tracks" or "sketches" folder) file into the [Strudel REPL](https://strudel.cc).
 2. **In VS Code:** Open a `.strudel` file with a Strudel extension installed (such as [Strudel VS](https://visualstudio.com)) and press `Ctrl+Enter` (`Cmd+Enter` on macOS) to evaluate.
 
 <!--
