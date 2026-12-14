@@ -1,0 +1,9 @@
+/*
+  something calm, i think this is basic house 
+*/
+setcpm(45) // set cycles per minute (120/4 = 30 cpm is the default)
+sound(`
+    bd * 4, 
+    [~ cp] * 2, 
+    [~ hh] * 4
+`).bank("RolandTR909")
