@@ -6,4 +6,4 @@ sound(`
     bd * 4, 
     [~ cp] * 2, 
     [~ hh] * 4
-`).bank("RolandTR909")
+`).bank("RolandTR909")._punchcard()
